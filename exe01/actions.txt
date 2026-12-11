@@ -1,7 +1,7 @@
 | Action | Owner | Deadline |
 |--------|-------|----------|
 | Prepare and send the matt brass renders for the 3 AUBE lamps to Helena. | Sofia Reyes | Within 5 days |
-| Produce the 3 matt brass prototypes. | Thomas Petit | Within 10 days |
+| Produce the 3 matt brass prototypes. | Thomas Petit | Within 9 days |
 | Update the AUBE packaging files with Bazar Betelgeuse's new logo and send them for Helena's approval before printing. | Sofia Reyes | Within 5 days |
 | Confirm the quantities: 1,500 globes for the launch and 300 additional globes for the separate post-launch delivery. | You (Project Manager) | Within 6 days |
 | Confirm the transport arrangements for the 1,500 launch globes. | Aiko Nguyen | After receiving the quantity confirmation; carrier slot must be secured within 6 days |
